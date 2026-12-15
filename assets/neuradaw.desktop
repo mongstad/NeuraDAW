@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=NeuraDAW
+Comment=Compose and render procedural soundscapes
+Exec=neuradaw %f
+Icon=neuradaw
+Terminal=false
+Categories=AudioVideo;Audio;AudioVideoEditing;

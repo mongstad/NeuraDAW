@@ -1,0 +1,42 @@
+cmake_minimum_required(VERSION 3.21)
+project(NeuraDAW VERSION 0.1.0 LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
+    set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type" FORCE)
+endif()
+find_package(Qt6 6.4 REQUIRED COMPONENTS Core Widgets Concurrent)
+qt_standard_project_setup()
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+    add_compile_options(-Wall -Wextra -Wpedantic)
+endif()
+
+add_library(neura_core
+    src/project.cpp src/library.cpp
+    src/audio/engine.cpp src/audio/analysis.cpp
+    src/audio/export.cpp src/audio/player.cpp)
+target_include_directories(neura_core PUBLIC src)
+target_link_libraries(neura_core PUBLIC Qt6::Core)
+add_library(neura_ui src/ui/style.cpp src/ui/timeline.cpp src/ui/monitor.cpp
+    src/ui/timeline.h src/ui/inspector.h src/ui/librarypanel.h src/ui/window.h
+    src/ui/inspector.cpp src/ui/librarypanel.cpp src/ui/window.cpp)
+target_link_libraries(neura_ui PUBLIC neura_core Qt6::Widgets Qt6::Concurrent)
+qt_add_executable(neuradaw src/main.cpp)
+target_link_libraries(neuradaw PRIVATE neura_ui)
+install(TARGETS neuradaw RUNTIME DESTINATION bin)
+if(UNIX AND NOT APPLE)
+    install(FILES assets/neuradaw.desktop DESTINATION share/applications)
+    install(FILES assets/neuradaw.svg DESTINATION share/icons/hicolor/scalable/apps)
+endif()
+
+include(CTest)
+if(BUILD_TESTING)
+    find_package(Qt6 REQUIRED COMPONENTS Test)
+    foreach(suite core ui)
+        add_executable(test_${suite} tests/${suite}.cpp)
+        target_link_libraries(test_${suite} PRIVATE neura_${suite} Qt6::Test)
+        add_test(NAME ${suite} COMMAND test_${suite})
+    endforeach()
+    set_tests_properties(ui PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+endif()
