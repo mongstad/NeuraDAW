@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #pragma once
 #include "audio/player.h"
 #include "style.h"
@@ -58,6 +59,7 @@ class MainWindow : public QMainWindow {
     QWidget* sidebar();
     void shortcuts();
     void projectMenu();
+    void showLicenses();
     void editMenu(Selection, QPoint);
     void change(Project, Selection, bool group = false);
     void history(bool forward);

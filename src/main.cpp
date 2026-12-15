@@ -1,4 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #include "audio/export.h"
+#include "license.h"
 #include "ui/window.h"
 #include <QApplication>
 #include <QCommandLineParser>
@@ -12,7 +14,7 @@ int main(int argc, char** argv) {
     bool offline = false;
     for (int i = 1; i < argc; ++i) {
         QByteArray arg(argv[i]);
-        if (arg == "--render" || arg.startsWith("--render=") || arg == "--demo" ||
+        if (arg == "--license" || arg == "--render" || arg.startsWith("--render=") || arg == "--demo" ||
             arg.startsWith("--demo=") || arg == "--help" || arg == "--help-all" || arg == "-h" ||
             arg == "-v" || arg == "--version")
             offline = true;
@@ -25,7 +27,8 @@ int main(int argc, char** argv) {
     app->setApplicationName("NeuraDAW");
     app->setApplicationVersion("0.1.0");
     QCommandLineParser parser;
-    parser.setApplicationDescription("Local procedural audio workstation");
+    parser.setApplicationDescription("Local procedural audio workstation (GPL-3.0-only)");
+    parser.addOption({"license", "Show the license and exit."});
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument("project", "A .neura project. Defaults to the Stillwater demo.",
@@ -37,6 +40,12 @@ int main(int argc, char** argv) {
     parser.addOption({"force", "Replace an existing command-line output."});
     parser.process(*app);
     try {
+        if (parser.isSet("license")) {
+            QFile gpl(":/legal/LICENSE");
+            require(gpl.open(QIODevice::ReadOnly), "Cannot open the embedded license.");
+            QTextStream(stdout) << licenseNotice << "\n\n" << QString::fromUtf8(gpl.readAll());
+            return 0;
+        }
         auto args = parser.positionalArguments();
         require(args.size() <= 1, "Expected one project at most.");
         require(!parser.isSet("demo") || (args.isEmpty() && !parser.isSet("render")),

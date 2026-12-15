@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #include "timeline.h"
 #include "audio/engine.h"
 #include <QJsonDocument>

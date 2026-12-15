@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #include "project.h"
 #include <QFile>
 #include <QJsonArray>

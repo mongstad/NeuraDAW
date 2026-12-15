@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #include "audio/analysis.h"
 #include "audio/export.h"
 #include "audio/player.h"

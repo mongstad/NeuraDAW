@@ -2,7 +2,26 @@
 
 NeuraDAW is a Linux-first desktop workstation for composing meditation audio. Every clip is an editable sound generator. Projects work offline, with no accounts, sample downloads or cloud services.
 
+## License
+
+Copyright (C) 2026 Johnny Mongstad
+
+NeuraDAW is licensed under the GNU General
+Public License v3.0 (GPL-3.0-only).
+
+
 ![Stillwater in the NeuraDAW editor](docs/workstation.png)
+
+
+## License and your music
+
+NeuraDAW is free and open-source software under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`). The project provides every feature free of charge, without subscriptions or paid feature restrictions. This commitment leaves everyone’s GPL rights intact, including the right to sell copies. NeuraDAW comes without warranty.
+
+**Your compositions and exported audio do not automatically inherit the GPL.** You choose the terms for your own original work. If you include someone else's material or copy protected material from the application, the rights in that material still apply. See [GPLv3 section 2](https://www.gnu.org/licenses/gpl-3.0.html#section2).
+
+The license covers the project's original code, documentation, artwork and example project. Third-party components keep their own terms. NeuraDAW uses Qt 6 under LGPLv3. See [third-party notices](THIRD_PARTY_NOTICES.md) and the [dependency audit and owner review items](docs/licensing/AUDIT.md). FFmpeg stays external. The audited host build has a GPL/FDK AAC conflict and must stay out of distributions pending review.
+
+Open **Project menu → About and licenses** for offline notices, or run `./build/neuradaw --license` to read the GPL.
 
 ## Run
 

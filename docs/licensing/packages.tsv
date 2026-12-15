@@ -1,0 +1,266 @@
+package	version	scopes	rpm_license
+OpenCL-ICD-Loader	3.1-1.20260519gitb7bd280.fc45.x86_64	ffmpeg,probe	Apache-2.0
+adwaita-mono-fonts	51.0-1.fc45.noarch	fonts	OFL-1.1
+alsa-lib	1.2.16.1-2.fc45.x86_64	ffmpeg,play,probe	LGPL-2.1-or-later
+aribb24	1.0.3^20160216git5e9be27-6.fc45.x86_64	ffmpeg,probe	LGPL-3.0-only
+bash	5.3.15-2.fc45.x86_64	audit,build	GPL-3.0-or-later
+binutils	2.47-1.fc45.x86_64	audit,build	GPL-3.0-or-later AND (GPL-3.0-or-later WITH Bison-exception-2.2) AND (LGPL-2.0-or-later WITH GCC-exception-2.0) AND BSD-3-Clause AND GFDL-1.3-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later
+bzip2-libs	1.0.8-24.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	BSD-4-Clause
+cairo	1.18.6-1.fc45.x86_64	ffmpeg,probe	LGPL-2.1-only OR MPL-1.1
+cairo-gobject	1.18.6-1.fc45.x86_64	ffmpeg,probe	LGPL-2.1-only OR MPL-1.1
+cjson	1.7.19-2.fc45.x86_64	ffmpeg,probe	MIT
+clang	23.1.6-1.fc45.x86_64	build	Apache-2.0 WITH LLVM-exception OR NCSA
+clang-libs	23.1.6-1.fc45.x86_64	build	Apache-2.0 WITH LLVM-exception OR NCSA
+cmake	4.3.0-7.fc45.x86_64	build,test	BSD-3-Clause AND MIT-open-group AND Zlib AND Apache-2.0
+codec2	1.2.0-10.fc45.x86_64	ffmpeg,probe	LGPL-2.1-only
+coreutils	9.11-6.fc45.x86_64	build	GPL-3.0-or-later AND GFDL-1.3-no-invariants-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later
+cyrus-sasl-lib	2.1.28-37.fc45.x86_64	audit,build,ffmpeg,probe,test	BSD-Attribution-HPND-disclaimer
+dbus-libs	1.16.6-1.fc45.x86_64	app,ffmpeg,platform,play,probe,test	(AFL-2.1 OR GPL-2.0-or-later) AND GPL-2.0-or-later
+double-conversion	3.4.0-4.fc45.x86_64	app,build,platform,test	BSD-3-Clause
+elfutils-debuginfod-client	0.197-1.fc45.x86_64	audit	GPL-3.0-or-later AND (GPL-2.0-or-later OR LGPL-3.0-or-later)
+elfutils-libelf	0.197-1.fc45.x86_64	audit	GPL-2.0-or-later OR LGPL-3.0-or-later
+expat	2.11.0-1.fc45.x86_64	build,test	MIT
+fdk-aac-free	2.0.3-3.fc45.x86_64	ffmpeg,probe	FDK-AAC
+ffmpeg	9.0.3-1.fc45.x86_64	ffmpeg,probe	GPLv3+
+ffmpeg-libs	9.0.3-1.fc45.x86_64	ffmpeg,probe	GPLv3+
+fftw-libs-double	3.3.10-18.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later AND MIT AND BSD-2-Clause
+flac-libs	1.5.0-9.fc45.x86_64	ffmpeg,probe	BSD-3-Clause AND GPL-2.0-or-later AND GFDL-1.3-or-later
+flite	2.2-14.fc45.x86_64	ffmpeg,probe	MIT
+fmt	12.1.0-3.fc45.x86_64	ffmpeg,probe	MIT
+fontconfig	2.18.4-1.fc45.x86_64	app,audit,ffmpeg,platform,probe,test	HPND AND LicenseRef-Fedora-Public-Domain AND Unicode-DFS-2016
+freeglut	3.8.0-3.fc45.x86_64	ffmpeg,probe	MIT
+freetype	2.14.3-3.fc45.x86_64	app,audit,ffmpeg,platform,probe,test	(FTL OR GPL-2.0-or-later) AND BSD-3-Clause AND MIT AND MIT-Modern-Variant AND LicenseRef-Fedora-Public-Domain AND Zlib
+fribidi	1.0.18-1.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later AND Unicode-DFS-2016
+game-music-emu	0.6.5-2.fc45.x86_64	ffmpeg,probe	LicenseRef-Callaway-LGPLv2+
+gcc	16.2.1-3.fc45.x86_64	build,header,startup	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel
+gcc-c++	16.2.1-3.fc45.x86_64	build	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel
+gdk-pixbuf2	2.44.8-3.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+giflib	6.1.3-3.fc45.x86_64	ffmpeg,probe	MIT
+glib2	2.90.2-1.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	LGPL-2.1-or-later
+glibc	2.44-2.fc45.x86_64	app,audit,build,direct,ffmpeg,platform,play,probe,test	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception
+glibc-common	2.44-2.fc45.x86_64	audit	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception
+glibc-devel	2.44-2.fc45.x86_64	header,startup	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception
+glycin-libs	2.2.6-1.fc45.x86_64	ffmpeg,probe	(MPL-2.0 OR LGPL-2.1-or-later) AND Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND CC0-1.0 AND GPL-3.0-or-later AND IJG AND ISC AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)
+gmp	6.3.0-6.fc45.x86_64	build,ffmpeg,probe	(LGPL-3.0-or-later OR GPL-2.0-or-later OR (LGPL-3.0-or-later AND GPL-2.0-or-later)) AND GFDL-1.3-invariants-or-later
+gnutls	3.8.14-1.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later AND LGPL-2.1-or-later
+google-noto-sans-fonts	20260601-3.fc45.noarch	fonts	OFL-1.1
+google-noto-sans-mono-fonts	20260601-3.fc45.noarch	fonts	OFL-1.1
+graphite2	1.3.14-22.fc45.x86_64	app,audit,ffmpeg,platform,probe,test	LGPL-2.1-or-later OR MPL-2.0 OR GPL-2.0-or-later
+gsm	1.0.24-3.fc45.x86_64	ffmpeg,probe	tu-berlin-2.0
+harfbuzz	15.0.0-2.fc45.x86_64	app,audit,ffmpeg,platform,probe,test	MIT-Modern-Variant
+highway	1.3.0-3.fc45.x86_64	ffmpeg,probe	Apache-2.0
+ilbc	3.0.4-21.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+jansson	2.14-5.fc45.x86_64	build,ffmpeg,probe	MIT AND LicenseRef-Fedora-Public-Domain
+jbigkit-libs	2.1-34.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later
+json-c	0.18-9.fc45.x86_64	audit	MIT
+jsoncpp	1.9.6-3.fc44.x86_64	build,test	LicenseRef-Fedora-Public-Domain OR MIT
+kernel-headers	7.3.3-300.fc45.x86_64	header	((GPL-2.0-only WITH Linux-syscall-note) OR BSD-2-Clause) AND ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause) AND ((GPL-2.0-only WITH Linux-syscall-note) OR CDDL-1.0) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND ((GPL-2.0-only WITH Linux-syscall-note) OR MIT) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR BSD-3-Clause) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR MIT) AND BSD-3-Clause AND (GPL-1.0-or-later WITH Linux-syscall-note) AND GPL-2.0-only AND (GPL-2.0-only WITH Linux-syscall-note) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.1-only WITH Linux-syscall-note) AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND MIT
+keyutils-libs	1.6.3-8.fc45.x86_64	audit,build,ffmpeg,probe,test	GPL-2.0-or-later AND LGPL-2.1-or-later
+krb5-libs	1.22.3-1.fc45.x86_64	audit,build,ffmpeg,probe,test	Brian-Gladman-2-Clause AND BSD-2-Clause AND (BSD-2-Clause OR GPL-2.0-or-later) AND BSD-2-Clause-first-lines AND BSD-3-Clause AND BSD-4-Clause AND CMU-Mach-nodoc AND FSFULLRWD AND HPND AND HPND-export2-US AND HPND-export-US AND HPND-export-US-acknowledgement AND HPND-export-US-modify AND ISC AND MIT AND MIT-CMU AND OLDAP-2.8 AND OpenVision
+lame-libs	4.0-1.fc45.x86_64	ffmpeg,probe	LGPL-2.0-or-later AND LGPL-2.1-or-later
+lcms2	2.16-8.fc45.x86_64	ffmpeg,probe	MIT AND GPL-3.0-or-later
+leptonica	1.87.0-5.fc45.x86_64	ffmpeg,probe	Leptonica
+libICE	1.1.2-5.fc45.x86_64	platform	MIT-open-group
+libSM	1.2.5-5.fc45.x86_64	platform	MIT AND MIT-open-group
+libX11	1.8.13-3.fc45.x86_64	app,ffmpeg,platform,probe,test	MIT AND X11
+libX11-xcb	1.8.13-3.fc45.x86_64	ffmpeg,platform,probe	MIT AND X11
+libXau	1.0.12-5.fc45.x86_64	app,ffmpeg,platform,probe,test	MIT-open-group
+libXext	1.3.6-6.fc45.x86_64	app,ffmpeg,platform,probe,test	MIT-open-group AND X11 AND HPND AND HPND-sell-variant AND SMLNJ AND MIT AND ISC AND HPND-doc AND HPND-doc-sell
+libXfixes	6.0.1-8.fc45.x86_64	ffmpeg,probe	MIT AND HPND-sell-variant
+libXi	1.8.4-1.fc45.x86_64	ffmpeg,probe	MIT-open-group AND SMLNJ AND MIT
+libXrender	0.9.12-5.fc45.x86_64	ffmpeg,probe	HPND-sell-variant
+libacl	2.4.0-2.fc45.x86_64	audit,build,test	LGPL-2.1-or-later
+libaom	3.15.3-1.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+libarchive	3.8.9-2.fc45.x86_64	build,test	BSD-2-Clause AND FSFULLR AND GPL-2.0-or-later WITH Libtool-exception AND BSD-3-Clause AND FSFUL
+libaribcaption	1.1.1-5.fc45.x86_64	ffmpeg,probe	MIT
+libass	0.17.4-3.fc45.x86_64	ffmpeg,probe	ISC
+libasyncns	0.8-35.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+libavc1394	0.5.4-28.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later AND LGPL-2.0-or-later
+libavdevice	9.0.3-1.fc45.x86_64	ffmpeg,probe	GPLv3+
+libb2	0.98.1-16.fc45.x86_64	app,build,platform,test	CC0-1.0 OR Apache-1.0 OR Apache-2.0
+libblkid	2.42.4-1.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+libbluray	1.4.0-5.fc45.x86_64	ffmpeg,probe	LGPL-2.0-or-later
+libbrotli	1.2.1-1.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	MIT
+libbs2b	3.1.0-38.fc45.x86_64	ffmpeg,probe	MIT
+libcaca	0.99-0.86.beta20.fc45.x86_64	ffmpeg,probe	WTFPL
+libcap	2.78-2.fc45.x86_64	audit,ffmpeg,probe	BSD-3-Clause OR GPL-2.0-only
+libcbor	0.14.0-3.fc45.x86_64	audit,build,ffmpeg,probe,test	MIT
+libcdio	2.3.0-2.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later AND BSD-2-Clause AND LGPL-2.1-or-later
+libcdio-paranoia	10.2+2.0.2-8.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later
+libchromaprint	1.6.1-2.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later
+libcom_err	1.47.4-2.fc45.x86_64	audit,build,ffmpeg,probe,test	MIT
+libcurl	8.21.0-13.fc45.x86_64	audit,build,ffmpeg,probe,test	curl
+libdatrie	0.2.14-3.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+libdav1d	1.5.5-1.fc45.x86_64	ffmpeg,probe	BSD-2-Clause AND ISC
+libdc1394	2.2.7-10.fc45.x86_64	ffmpeg,probe	LGPL-2.0-or-later
+libdovi	3.3.2-4.fc45.x86_64	ffmpeg,probe	MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
+libdrm	2.4.134-2.fc45.x86_64	ffmpeg,probe	MIT
+libdvdnav	7.0.0-2.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later AND LGPL-2.1-or-later
+libdvdread	7.1.1-1.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later AND LGPL-2.1-or-later AND (GPL-2.0-only OR GPL-3.0-only) AND LicenseRef-Fedora-Public-Domain
+libedit	3.1-60.20260512cvs.fc45.x86_64	build	BSD-3-Clause AND BSD-2-Clause AND ISC
+liberation-sans-fonts	2.1.5-16.fc45.noarch	fonts	OFL-1.1-RFN
+libevent	2.1.13-1.fc45.x86_64	audit,build,ffmpeg,probe,test	BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain
+libffi	3.5.2-3.fc45.x86_64	build,ffmpeg,platform,probe	MIT AND CC-PDDC AND (GPL-3.0-or-later WITH Texinfo-exception)
+libfido2	1.17.0-6.fc45.x86_64	audit,build,ffmpeg,probe,test	BSD-2-Clause
+libgcc	16.2.1-3.fc45.x86_64	app,audit,build,direct,ffmpeg,platform,play,probe,test	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel
+libgcrypt	1.12.2-2.fc45.x86_64	ffmpeg,probe	BSD-3-Clause AND (BSD-3-Clause OR GPL-2.0-only) AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND MIT-Modern-Variant
+libglvnd	1.7.0-10.fc45.x86_64	app,ffmpeg,platform,probe,test	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro
+libglvnd-egl	1.7.0-10.fc45.x86_64	app,platform,test	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro
+libglvnd-glx	1.7.0-10.fc45.x86_64	app,direct,ffmpeg,platform,probe,test	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro
+libglvnd-opengl	1.7.0-10.fc45.x86_64	app,direct,ffmpeg,platform,probe,test	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro
+libgomp	16.2.1-3.fc45.x86_64	app,build,ffmpeg,platform,probe,test	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel
+libgpg-error	1.61-2.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later AND (BSD-3-Clause OR LGPL-2.1-or-later) AND FSFULLR AND GPL-2.0-or-later
+libicu	78.3-9.fc45.x86_64	app,build,ffmpeg,platform,probe,test	Unicode-DFS-2016 AND BSD-2-Clause AND BSD-3-Clause AND NAIST-2003 AND LicenseRef-Fedora-Public-Domain
+libidn2	2.3.8-4.fc45.x86_64	audit,build,ffmpeg,probe,test	(GPL-2.0-or-later OR LGPL-3.0-or-later) AND GPL-3.0-or-later
+libiec61883	1.2.0-53.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later AND GPL-2.0-or-later
+libjpeg-turbo	3.1.4.1-2.fc45.x86_64	ffmpeg,probe	Zlib AND BSD-3-Clause AND MIT AND IJG
+libjxl	0.11.2-3.fc45.x86_64	ffmpeg,probe	BSD-3-Clause AND Apache-2.0 AND Zlib
+libklvanc	1.6.0-5.fc45.x86_64	ffmpeg,probe	LGPL-2.1
+liblc3	1.1.3-9.fc45.x86_64	ffmpeg,probe	Apache-2.0
+libldb	4.25.2-2.fc45.x86_64	ffmpeg,probe	LGPL-3.0-or-later
+liblerc	4.3.0-1.fc45.x86_64	ffmpeg,probe	Apache-2.0
+libmodplug	0.8.9.0-30.fc45.x86_64	ffmpeg,probe	LicenseRef-Fedora-Public-Domain
+libmount	2.42.4-1.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+libmpc	1.4.1-2.fc45.x86_64	build	LGPL-3.0-or-later AND FSFAP
+libmysofa	1.3.5-1.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+libnghttp2	1.69.0-6.fc45.x86_64	audit,build,ffmpeg,probe,test	MIT
+libnghttp3	1.19.0-1.fc45.x86_64	audit,build,ffmpeg,probe,test	MIT
+libogg	1.3.6-4.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+libopenmpt	0.8.10-1.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+libplacebo	7.360.1-4.fc45.x86_64	ffmpeg,probe	LGPL-2.0-or-later
+libpng	1.6.59-1.fc45.x86_64	app,audit,ffmpeg,platform,probe,test	zlib
+libpsl	0.23.1-1.fc45.x86_64	audit,build,ffmpeg,probe,test	MIT
+librabbitmq	0.18.1-1.fc45.x86_64	ffmpeg,probe	MIT
+libraw1394	2.1.2-39.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+librist	0.2.11-2.fc45.x86_64	ffmpeg,probe	BSD-2-Clause and ISC
+librsvg2	2.63.4-1.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later AND Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)
+libsamplerate	0.2.2-13.fc45.x86_64	ffmpeg,probe	BSD-2-Clause
+libseccomp	2.6.1-3.fc45.x86_64	ffmpeg,probe	LGPL-2.1-only
+libselinux	3.11-5.fc45.x86_64	audit,build,ffmpeg,play,probe,test	LicenseRef-Fedora-Public-Domain
+libshaderc	2026.4-2.fc45.x86_64	ffmpeg,probe	Apache-2.0
+libsmbclient	4.25.2-2.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later AND LGPL-3.0-or-later
+libsndfile	1.2.2-12.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause
+libsodium	1.0.22-2.fc45.x86_64	ffmpeg,probe	ISC AND BSD-2-Clause AND CC0-1.0
+libssh	0.12.2-1.fc45.x86_64	audit,build,ffmpeg,probe,test	LGPL-2.1-or-later
+libstdc++	16.2.1-3.fc45.x86_64	app,audit,build,direct,ffmpeg,header,platform,probe,test	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel
+libstdc++-devel	16.2.1-3.fc45.x86_64	header	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel
+libtalloc	2.5.0-2.fc45.x86_64	ffmpeg,probe	LGPL-3.0-or-later
+libtasn1	4.21.0-2.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later AND LGPL-2.1-or-later
+libtdb	1.4.15-4.fc45.x86_64	ffmpeg,probe	LGPL-3.0-or-later
+libtevent	0.17.4-2.fc45.x86_64	ffmpeg,probe	LGPL-3.0-or-later
+libthai	0.1.30-3.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+libtheora	1.1.1-42.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+libtiff	4.7.2-3.fc45.x86_64	ffmpeg,probe	libtiff
+libudfread	1.2.0-4.fc45.x86_64	ffmpeg,probe	LGPL-2.0-or-later
+libunibreak	6.1-5.fc45.x86_64	ffmpeg,probe	Zlib
+libunistring	1.1-12.fc45.x86_64	audit,build,ffmpeg,probe,test	GPL-2.0-or-later OR LGPL-3.0-or-later
+libunwind	1.8.3-4.fc45.x86_64	ffmpeg,probe	MIT
+libusb1	1.0.30-2.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+libuuid	2.42.4-1.fc45.x86_64	platform	BSD-3-Clause
+libuv	1.52.1-2.fc45.x86_64	build,test	MIT AND CC-BY-4.0 AND ISC AND BSD-2-Clause
+libv4l	1.32.0-4.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later AND GPL-2.0-or-later AND IJG-short AND BSD-2-Clause
+libva	2.24.1-2.fc45.x86_64	ffmpeg,probe	MIT AND HPND-sell-variant AND ICU
+libvdpau	1.5-12.fc45.x86_64	ffmpeg,probe	MIT
+libvmaf	3.2.1-1.fc45.x86_64	ffmpeg,probe	BSD-2-Clause-Patent
+libvorbis	1.3.7-21.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+libvpl	2.17.0-2.fc45.x86_64	ffmpeg,probe	MIT
+libvpx	1.17.0-1.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+libwayland-client	1.26.0-3.fc45.x86_64	platform	MIT
+libwayland-cursor	1.26.0-3.fc45.x86_64	platform	MIT
+libwayland-egl	1.26.0-3.fc45.x86_64	platform	MIT
+libwbclient	4.25.2-2.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later AND LGPL-3.0-or-later
+libwebp	1.6.0-4.fc45.x86_64	ffmpeg,probe	Apache-2.0 AND BSD-3-Clause WITH Google-Patent-WebM AND BSD-3-Clause AND FSFULLRWD
+libxcb	1.17.0-8.fc45.x86_64	app,ffmpeg,platform,probe,test	X11
+libxcrypt	4.5.2-4.fc45.x86_64	audit,build,ffmpeg,probe,test	LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND BSD-2-Clause-FreeBSD AND 0BSD AND CC0-1.0 AND LicenseRef-Fedora-Public-Domain
+libxkbcommon	1.13.1-4.fc45.x86_64	app,platform,test	MIT AND X11 AND MIT-CMU
+libxkbcommon-x11	1.13.1-4.fc45.x86_64	platform	MIT AND X11 AND MIT-CMU
+libxml2	2.15.4-1.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	MIT AND ISC-Veillard AND W3C
+libzstd	1.6.0-1.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	BSD-3-Clause OR GPL-2.0-only
+lilv-libs	0.28.0-3.fc45.x86_64	ffmpeg,probe	MIT
+llvm-libs	23.1.6-1.fc45.x86_64	build	Apache-2.0 WITH LLVM-exception OR NCSA
+lpcnetfreedv	0.5-11.fc45.x86_64	ffmpeg,probe	LicenseRef-Callaway-BSD
+lua-libs	5.5.1-2.fc45.x86_64	audit	MIT
+lz4-libs	1.10.0-5.fc45.x86_64	build,test	GPL-2.0-or-later AND BSD-2-Clause
+make	4.4.1-13.fc45.x86_64	build	GPL-3.0-or-later AND LGPL-2.1-or-later AND GFDL-1.3-or-later AND FSFULLR
+mesa-libGLU	9.0.3-9.fc45.x86_64	ffmpeg,probe	X11
+mpfr	4.2.2-4.fc45.x86_64	build	LGPL-3.0-or-later
+mpg123-libs	1.33.6-3.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later
+ncurses-libs	6.6-3.fc45.x86_64	audit,build,ffmpeg,probe	MIT-open-group
+nettle	4.0-5.fc45.x86_64	ffmpeg,probe	LGPL-3.0-or-later OR GPL-2.0-or-later
+nettle3.10	3.10.1-7.fc45.x86_64	ffmpeg,probe	(LGPL-3.0-or-later OR GPL-2.0-or-later) AND MIT
+ngtcp2	1.22.1-3.fc45.x86_64	audit,build,ffmpeg,probe,test	MIT
+ngtcp2-crypto-gnutls	1.22.1-3.fc45.x86_64	ffmpeg,probe	MIT
+ngtcp2-crypto-ossl	1.22.1-3.fc45.x86_64	audit,build,ffmpeg,probe,test	MIT
+ninja-build	1.13.2-6.fc45.x86_64	audit,build	Apache-2.0
+numactl-libs	2.0.19-5.fc45.x86_64	ffmpeg,probe	LGPL-2.1-only and GPL-2.0-only
+openal-soft	1.24.2-10.fc45.x86_64	ffmpeg,probe	LGPL-2.0-or-later AND BSD-3-Clause AND GPL-2.0-or-later AND Apache-2.0 AND (LGPL-2.0-or-later AND BSD-3-Clause) AND (MIT WITH fmt-exception) AND NCL AND MIT AND LicenseRef-Fedora-Public-Domain
+openapv-libs	1.1.3.0-1.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+opencore-amr	0.1.6-11.fc45.x86_64	ffmpeg,probe	Apache-2.0
+openh264	2.6.0-3.fc45.x86_64	ffmpeg,probe	BSD-2-Clause
+openjpeg	2.5.4-5.fc45.x86_64	ffmpeg,probe	BSD-2-Clause AND MIT
+openldap	2.6.16-1.fc45.x86_64	audit,build,ffmpeg,probe,test	OLDAP-2.8
+openpgm	5.3.128-7.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+openssl-libs	4.0.4-1.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	Apache-2.0
+opus	1.6-3.fc45.x86_64	ffmpeg,probe	BSD-3-Clause AND BSD-2-Clause
+p11-kit	0.26.6-1.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+pango	1.58.3-1.fc45.x86_64	ffmpeg,probe	LGPL-2.0-or-later
+pcre2	10.49-1.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later
+pcre2-utf16	10.49-1.fc45.x86_64	app,build,platform,test	BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later
+pipewire-alsa	1.6.12-1.fc45.x86_64	play	MIT
+pipewire-jack-audio-connection-kit-libs	1.6.12-1.fc45.x86_64	ffmpeg,play,probe	MIT
+pipewire-libs	1.6.12-1.fc45.x86_64	ffmpeg,play,probe	MIT AND GPL-2.0-or-later AND BSD-2-Clause AND LGPL-2.0-or-later
+pixman	0.46.2-4.fc45.x86_64	ffmpeg,probe	MIT
+popt	1.19-11.fc45.x86_64	audit	MIT AND LicenseRef-Fedora-Public-Domain
+portaudio	19.7.0-4.fc45.x86_64	play	MIT
+pulseaudio-libs	17.0-11.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+python3	3.15.2-1.fc45.x86_64	audit,test	Python-2.0.1
+python3-libs	3.15.2-1.fc45.x86_64	audit,test	Python-2.0.1 AND MIT AND BSD-3-Clause AND MIT-CMU AND HPND-SMC AND BSD-2-Clause AND dtoa AND Apache-2.0 AND ISC AND Unicode-3.0
+qrencode-libs	4.1.1-13.fc45.x86_64	ffmpeg,probe	LicenseRef-Callaway-LGPLv2+
+qt6-qtbase	6.12.1-1.fc45.x86_64	app,build,direct,platform,test	LGPL-3.0-only OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+qt6-qtbase-devel	6.12.1-1.fc45.x86_64	build,header	LGPL-3.0-only OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+qt6-qtbase-gui	6.12.1-1.fc45.x86_64	app,direct,platform,test	LGPL-3.0-only OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+rav1e-libs	0.8.1-4.fc45.x86_64	ffmpeg,probe	BSD-2-Clause AND ISC AND MIT AND LicenseRef-BSD-2-Clause-WITH-AdditionRef-AOMPL-1.0 AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (Unlicense OR MIT)
+rhash	1.4.5-5.fc45.x86_64	build,test	MIT
+rpm	6.1.0-1.fc45.x86_64	audit	GPL-2.0-or-later
+rpm-libs	6.1.0-1.fc45.x86_64	audit	GPL-2.0-or-later OR LGPL-2.1-or-later
+rpm-sequoia	1.10.3-2.fc45.x86_64	audit	LGPL-2.0-or-later AND Apache-2.0 AND BSD-3-Clause AND BSL-1.0 AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)
+rsms-inter-fonts	4.1-4.fc45.noarch	fonts	OFL-1.1
+rubberband-libs	4.0.0-6.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later
+samba-client-libs	4.25.2-2.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later AND LGPL-3.0-or-later
+samba-core-libs	4.25.2-2.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later AND LGPL-3.0-or-later
+samba-ndr-libs	4.25.2-2.fc45.x86_64	ffmpeg,probe	GPL-3.0-or-later AND LGPL-3.0-or-later
+serd	0.32.10-2.fc45.x86_64	ffmpeg,probe	ISC
+slang	2.3.3-10.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later
+snappy	1.2.2-6.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+sord	0.16.22-2.fc45.x86_64	ffmpeg,probe	ISC
+soxr	0.1.3-22.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+speex	1.2.0-22.fc45.x86_64	ffmpeg,probe	BSD-3-clause AND TU-Berlin-1.0
+spirv-tools-libs	2026.4-1.fc45.x86_64	ffmpeg,probe	Apache-2.0
+sqlite-libs	3.54.1-2.fc45.x86_64	audit	blessing
+sratom	0.6.22-2.fc45.x86_64	ffmpeg,probe	MIT
+srt-libs	1.5.7-1.fc45.x86_64	ffmpeg,probe	MPL-2.0
+svt-av1-libs	3.1.2-3.fc45.x86_64	ffmpeg,probe	LicenseRef-BSD-3-Clause-Clear-WITH-AdditionRef-AOMPL-1.0 AND MIT AND ISC AND LicenseRef-Fedora-Public-Domain AND BSD-2-Clause
+systemd-libs	262.2-1.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	LGPL-2.1-or-later AND MIT
+tesseract-libs	5.5.5-1.fc45.x86_64	ffmpeg,probe	Apache-2.0
+twolame-libs	0.4.0-10.fc45.x86_64	ffmpeg,probe	LGPL-2.1-or-later
+vid.stab	1.1.1-9.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later
+vo-amrwbenc	0.1.3-25.fc45.x86_64	ffmpeg,probe	Apache-2.0
+vulkan-loader	1.4.363.0-1.fc45.x86_64	ffmpeg,probe	Apache-2.0
+vvenc-libs	1.14.0-1.fc45.x86_64	ffmpeg,probe	BSD-3-Clause-Clear
+x264-libs	0.165-10.20250608gitb35605ac.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later and Khronos
+x265-libs	4.3-1.fc45.x86_64	ffmpeg,probe	GPLv2+ and BSD
+xcb-util	0.4.1-10.fc45.x86_64	platform	X11-distribute-modifications-variant
+xcb-util-cursor	0.1.6-3.fc45.x86_64	platform	X11-distribute-modifications-variant
+xcb-util-image	0.4.1-10.fc45.x86_64	platform	X11-distribute-modifications-variant
+xcb-util-keysyms	0.4.1-10.fc45.x86_64	platform	X11-distribute-modifications-variant
+xcb-util-renderutil	0.3.10-10.fc45.x86_64	platform	X11-distribute-modifications-variant AND HPND-sell-variant
+xcb-util-wm	0.4.2-10.fc45.x86_64	platform	X11-distribute-modifications-variant
+xevd-libs	0.7.0-2.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+xeve-libs	0.7.0-2.fc45.x86_64	ffmpeg,probe	BSD-3-Clause
+xvidcore	1.3.7-20.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later
+xz-libs	5.8.3-2.fc45.x86_64	audit,build,ffmpeg,probe,test	0BSD
+zeromq	4.3.5-24.fc45.x86_64	ffmpeg,probe	MPL-2.0 AND BSD-3-Clause AND MIT
+zimg	3.0.6-3.fc44.x86_64	ffmpeg,probe	WTFPL
+zix	0.8.0-3.fc45.x86_64	ffmpeg,probe	ISC
+zlib-ng-compat	2.3.3-6.fc45.x86_64	app,audit,build,ffmpeg,platform,probe,test	Zlib
+zvbi	0.2.46-1.fc45.x86_64	ffmpeg,probe	GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause AND MIT

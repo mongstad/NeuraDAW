@@ -1,10 +1,13 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #include "ui/monitor.h"
 #include "ui/timeline.h"
 #include "ui/window.h"
 #include <QFileDialog>
 #include <QLineEdit>
+#include <QMenu>
 #include <QProgressDialog>
 #include <QTemporaryDir>
+#include <QTextBrowser>
 #include <QTreeWidget>
 #include <QtTest>
 using namespace neura;
@@ -17,6 +20,43 @@ class UiTests : public QObject {
         QStandardPaths::setTestModeEnabled(true);
         QApplication::setAttribute(Qt::AA_DontUseNativeDialogs);
         setupStyle();
+    }
+    void licenses() {
+        MainWindow w;
+        w.show();
+        bool selected = false, complete = false;
+        QTimer::singleShot(0, &w, [&] {
+            auto* menu = qobject_cast<QMenu*>(QApplication::activePopupWidget());
+            if (!menu) return;
+            menu->close();
+            for (auto* action : menu->actions()) {
+                if (!action->text().startsWith("About and licenses")) continue;
+                selected = true;
+                QTimer::singleShot(0, &w, [&] {
+                    auto* dialog = QApplication::activeModalWidget();
+                    if (!dialog) return;
+                    auto* choices = dialog->findChild<QComboBox*>();
+                    auto* reader = dialog->findChild<QTextBrowser*>();
+                    if (choices && reader) {
+                        complete = reader->toPlainText().contains("END OF TERMS AND CONDITIONS") &&
+                                   choices->findText("LGPL-3.0-only.txt") >= 0 &&
+                                   choices->findText("PortAudio.txt") >= 0;
+                        for (int i = 1; i < choices->count(); ++i) {
+                            choices->setCurrentIndex(i);
+                            complete &= reader->toPlainText().size() > 100;
+                        }
+                    }
+                    dialog->close();
+                });
+                action->trigger();
+                break;
+            }
+        });
+        auto* project = w.findChild<QPushButton*>("projectMenu");
+        QVERIFY(project);
+        project->click();
+        QVERIFY(selected);
+        QVERIFY(complete);
     }
     void appearance() {
         MainWindow w;

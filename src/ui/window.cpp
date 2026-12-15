@@ -1,13 +1,16 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #include "window.h"
 #include "audio/export.h"
 #include "inspector.h"
 #include "librarypanel.h"
+#include "license.h"
 #include "monitor.h"
 #include "timeline.h"
 #include <QApplication>
 #include <QButtonGroup>
 #include <QCloseEvent>
 #include <QDialogButtonBox>
+#include <QDir>
 #include <QFileDialog>
 #include <QFutureWatcher>
 #include <QInputDialog>
@@ -18,6 +21,7 @@
 #include <QShortcut>
 #include <QStackedWidget>
 #include <QStandardItemModel>
+#include <QTextBrowser>
 #include <QtConcurrentRun>
 #include <cmath>
 
@@ -353,6 +357,47 @@ void MainWindow::shortcuts() {
             select(all[index < 0 ? 0 : (index + delta + all.size()) % all.size()]);
         });
 }
+void MainWindow::showLicenses() {
+    QDialog dialog(this);
+    dialog.setWindowTitle("About and licenses");
+    dialog.resize(710, 610);
+    auto* layout = column(&dialog, 18, 12);
+    layout->addWidget(label("NeuraDAW " + QCoreApplication::applicationVersion(), 19, foreground, 650));
+    auto* summary = label(licenseNotice, 13);
+    summary->setWordWrap(true);
+    layout->addWidget(summary);
+    auto* documents = combo({});
+    documents->setAccessibleName("License document");
+    documents->addItem("GNU GPL version 3 only", ":/legal/LICENSE");
+    documents->addItem("Third-party notices", ":/legal/THIRD_PARTY_NOTICES.md");
+    const QDir dir(":/legal/third_party/licenses");
+    for (const auto& file : dir.entryList({"*.txt"}, QDir::Files, QDir::Name))
+        documents->addItem(file, dir.filePath(file));
+    layout->addWidget(documents);
+    auto* reader = new QTextBrowser;
+    reader->setAccessibleName("License text");
+    reader->setOpenExternalLinks(true);
+    layout->addWidget(reader, 1);
+    auto display = [documents, reader] {
+        QFile file(documents->currentData().toString());
+        if (!file.open(QIODevice::ReadOnly)) {
+            reader->setPlainText("Cannot open this document.");
+            return;
+        }
+        const auto text = QString::fromUtf8(file.readAll());
+        if (file.fileName().endsWith(".md"))
+            reader->setMarkdown(text);
+        else
+            reader->setPlainText(text);
+    };
+    connect(documents, &QComboBox::currentIndexChanged, &dialog, display);
+    display();
+    auto* buttons = new QDialogButtonBox(QDialogButtonBox::Close);
+    connect(buttons, &QDialogButtonBox::rejected, &dialog, &QDialog::reject);
+    layout->addWidget(buttons);
+    dialog.exec();
+}
+
 void MainWindow::projectMenu() {
     QMenu menu(this);
     menu.addAction("New project    Ctrl+N", this, [this] {
@@ -376,6 +421,8 @@ void MainWindow::projectMenu() {
     menu.addAction("Save as…    Ctrl+Shift+S", this, [this] { save(true); });
     menu.addSeparator();
     menu.addAction("Export audio…    Ctrl+E", this, &MainWindow::exportDialog);
+    menu.addSeparator();
+    menu.addAction("About and licenses…", this, &MainWindow::showLicenses);
     place(menu, projectButton);
 }
 void MainWindow::editMenu(Selection s, QPoint pt) {

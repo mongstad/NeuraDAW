@@ -1,0 +1,63 @@
+Copyright (C) 2011 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Stephen Kelly <stephen.kelly@kdab.com>
+Copyright (C) 2011 Thiago Macieira <thiago@kde.org>
+Copyright (C) 2012 David Faure <faure@kde.org>
+Copyright (C) 2012 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+Copyright (C) 2013 Aleix Pol Gonzalez <aleixpol@kde.org>
+Copyright (C) 2013 BlackBerry Limited. All rights reserved.
+Copyright (C) 2013 David Faure <faure+bluesystems@kde.org>
+Copyright (C) 2013 John Layt <jlayt@kde.org>
+Copyright (C) 2013 Laszlo Papp <lpapp@kde.org>
+Copyright (C) 2013 Olivier Goffart <ogoffart@woboq.com>
+Copyright (C) 2013 Richard J. Moore <rich@kde.org>.
+Copyright (C) 2013 Ruslan Nigmatullin <euroelessar@yandex.ru>
+Copyright (C) 2014 Ivan Komissarov <ABBAPOH@gmail.com>
+Copyright (C) 2014 Olivier Goffart <ogoffart@woboq.com>
+Copyright (C) 2014 by Southwest Research Institute (R)
+Copyright (C) 2015 Keith Gardner <kreios4004@gmail.com>
+Copyright (C) 2015 Klaralvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author David Faure <david.faure@kdab.com>
+Copyright (C) 2015 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Marc Mutz <marc.mutz@kdab.com>
+Copyright (C) 2016 Intel Corporation.
+Copyright (C) 2016 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author David Faure <david.faure@kdab.com>
+Copyright (C) 2016 The Qt Company Ltd.
+Copyright (C) 2016 by Southwest Research Institute (R)
+Copyright (C) 2017 Intel Corporation.
+Copyright (C) 2017 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+Copyright (C) 2017 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Marc Mutz <marc.mutz@kdab.com>
+Copyright (C) 2017 The Qt Company Ltd.
+Copyright (C) 2018 Intel Corporation.
+Copyright (C) 2018 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+Copyright (C) 2018 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Marc Mutz <marc.mutz@kdab.com>
+Copyright (C) 2018 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Sérgio Martins <sergio.martins@kdab.com>
+Copyright (C) 2018 Luca Beldi <v.ronin@yahoo.it>
+Copyright (C) 2018 The Qt Company Ltd.
+Copyright (C) 2019 Intel Corporation
+Copyright (C) 2019 Intel Corporation.
+Copyright (C) 2019 Klarälvdalens Datakonsult AB.
+Copyright (C) 2019 Mail.ru Group.
+Copyright (C) 2019 Olivier Goffart <ogoffart@woboq.com>
+Copyright (C) 2019 The Qt Company Ltd.
+Copyright (C) 2020 Giuseppe D'Angelo <dangelog@gmail.com>.
+Copyright (C) 2020 Intel Corporation.
+Copyright (C) 2020 Klaralvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+Copyright (C) 2020 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+Copyright (C) 2020 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Marc Mutz <marc.mutz@kdab.com>
+Copyright (C) 2020 The Qt Company Ltd.
+Copyright (C) 2021 Intel Corporation.
+Copyright (C) 2021 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Marc Mutz <marc.mutz@kdab.com>
+Copyright (C) 2021 The Qt Company Ltd.
+Copyright (C) 2022 Intel Corporation
+Copyright (C) 2022 Intel Corporation.
+Copyright (C) 2022 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+Copyright (C) 2022 The Qt Company Ltd.
+Copyright (C) 2023 Ahmad Samir <a.samirh78@gmail.com>
+Copyright (C) 2023 Intel Corporation.
+Copyright (C) 2023 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Marc Mutz <marc.mutz@kdab.com>, Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+Copyright (C) 2023 The Qt Company Ltd.
+Copyright (C) 2024 Ahmad Samir <a.samirh78@gmail.com>
+Copyright (C) 2024 Intel Corporation.
+Copyright (C) 2024 The Qt Company Ltd.
+Copyright (C) 2025 Aurélien Brooke <aurelien@bahiasoft.fr>
+Copyright (C) 2025 Intel Corporation.
+Copyright (C) 2025 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com, author Giuseppe D'Angelo <giuseppe.dangelo@kdab.com>
+Copyright (C) 2025 The Qt Company Ltd.
+Copyright (C) 2026 The Qt Company Ltd.

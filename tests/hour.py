@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Optional end-to-end check with a real 60-minute, 24-bit FLAC export."""
 import json
 import subprocess
